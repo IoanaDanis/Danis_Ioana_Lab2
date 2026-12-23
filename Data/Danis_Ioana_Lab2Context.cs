@@ -7,4 +7,6 @@ public class Danis_Ioana_Lab2Context(DbContextOptions<Danis_Ioana_Lab2Context> o
     public DbSet<Danis_Ioana_Lab2.Models.Authors> Authors { get; set; } = default!;
     public DbSet<Danis_Ioana_Lab2.Models.Category> Category { get; set; } = default!;
     public DbSet<Danis_Ioana_Lab2.Models.BookCategory> BookCategory { get; set; } = default!;
+    public DbSet<Danis_Ioana_Lab2.Models.Member> Member { get; set; } = default!;
+    public DbSet<Danis_Ioana_Lab2.Models.Borrowing> Borrowing { get; set; } = default!;
 }
