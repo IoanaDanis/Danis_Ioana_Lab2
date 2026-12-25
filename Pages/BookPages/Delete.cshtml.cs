@@ -1,9 +1,12 @@
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 using Microsoft.EntityFrameworkCore;
 using Danis_Ioana_Lab2.Models;
 
 namespace Danis_Ioana_Lab2.Pages.BookPages;
+
+[Authorize(Roles = "Admin")]
 
 public class DeleteModel : PageModel
 {

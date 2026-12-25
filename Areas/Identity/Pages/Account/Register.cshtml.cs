@@ -101,6 +101,15 @@ public class RegisterModel : PageModel
             }
             return Page();
         }
+        var role = await _userManager.AddToRoleAsync(user, "User");
+        if (!role.Succeeded)
+        {
+            foreach (var error in role.Errors)
+            {
+                ModelState.AddModelError(string.Empty, error.Description);
+            }
+            return Page();
+        }
 
         Member = new Member
         {

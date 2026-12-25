@@ -1,10 +1,11 @@
-
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.Rendering;
+using Microsoft.AspNetCore.Authorization;
 using Danis_Ioana_Lab2.Models;
 
 namespace Danis_Ioana_Lab2.Pages.BookPages;
 
+[Authorize(Roles = "Admin")]
 public class CreateModel : BookCategoriesPageModel
 {
     private readonly Danis_Ioana_Lab2Context _context;
